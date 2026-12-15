@@ -25,9 +25,6 @@ export function useLanguage() {
 }
 export function useWeddingData() {
   const {t} = useLanguage();
-  const eventKeys = ['engagement', 'ganesh', 'haldi', 'sangeet', 'wedding'] as const;
-  const timeKeys = ['engagementTime', 'ganeshTime', 'haldiTime', 'sangeetTime', 'weddingTime'] as const;
-  const dressKeys = ['traditionalDress', 'traditionalDress', 'haldiDress', 'festiveDress', 'weddingDress'] as const;
   const altKeys = ['photoCoupleAlt', 'photoFamilyOneAlt', 'photoFamilyTwoAlt'] as const;
   const captionKeys = ['photoCoupleCaption', 'photoFamilyOneCaption', 'photoFamilyTwoCaption'] as const;
   return {
@@ -40,10 +37,10 @@ export function useWeddingData() {
     venue: {...weddingData.venue, name: t('venueName'), address: t('address')},
     contact: {...weddingData.contact, name: t('contactName')},
     photos: weddingData.photos.map((photo, i) => ({...photo, alt: t(altKeys[i]), caption: t(captionKeys[i])})),
-    events: weddingData.events.map((event, i) => ({...event,
-      name: t(`${eventKeys[i]}Title`), subtitle: t(`${eventKeys[i]}Subtitle`),
-      description: t(`${eventKeys[i]}Description`), time: t(timeKeys[i]),
-      date: (i === 4 ? '16 ' : '15 ') + t('month') + ' 2027', dress: t(dressKeys[i]),
+    events: weddingData.events.map((event) => ({...event,
+      name: t(`${event.key}Title`), subtitle: t(`${event.key}Subtitle`),
+      description: t(`${event.key}Description`), time: t(`${event.key}Time`),
+      date: t(event.day === '15' ? 'friday' : 'weekday') + ', ' + event.day + ' ' + t('month') + ' 2027', dress: t(event.dress),
     })),
   };
 }

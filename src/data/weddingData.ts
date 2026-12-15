@@ -4,10 +4,10 @@ import familyCelebrationTwo from '../assets/photos/family-celebration-2.jpg';
 
 export const weddingData = {
   bride: 'Ishwari', brideFull: 'Ishwari Pathak', groom: 'Sagar', groomFull: 'Sagar Dave',
-  date: '2027-01-16T10:00:00+05:30', dateLabel: '16 January 2027',
-  dateParts: { day: '16', month: 'January', year: '2027', weekday: 'Saturday', time: '10:00 AM', timezone: 'IST' },
-  calendar: { start: '20270116T043000Z', end: '20270116T073000Z', uid: 'sagar-ishwari-20270116@wedding' },
-  engagementNote: 'The celebrations begin with the engagement on the morning of 15 January.',
+  date: '2027-01-16T12:15:00+05:30', dateLabel: '16 January 2027',
+  dateParts: { day: '16', month: 'January', year: '2027', weekday: 'Saturday', time: '12:15 PM', timezone: 'IST' },
+  calendar: { start: '20270116T064500Z', uid: 'sagar-ishwari-20270116@wedding' },
+  engagementNote: 'The celebrations begin with Mandap Muhurat on Friday, 15 January at 9:00 AM IST.',
   invitation: 'With the blessings of Lord Ganesha and the love of our families, we joyfully invite you to celebrate our wedding.',
   families: { groom: 'The Dave family', bride: 'The Pathak family' },
   venue: {
@@ -27,10 +27,101 @@ export const weddingData = {
   ],
   story: 'Some journeys lead you somewhere. Ours led us to each other. With full hearts and our favourite people by our side, we’re beginning the most beautiful chapter yet.',
   events: [
-    { name: 'Engagement', subtitle: 'The beginning of forever', date: '15 January 2027', time: '7:00 AM – 9:00 AM', description: 'Two hearts, two families, and a beautiful promise. Join us for our engagement ceremony.', icon: 'heart', dress: 'Traditional Indian attire' },
-    { name: 'Ganesh Sthapna & Mandap Murat', subtitle: '& Mandap Murat', date: '15 January 2027', time: '9:00 AM – 12:00 PM', description: 'An auspicious beginning, with prayers, blessings, and the warmth of family.', icon: 'sun', dress: 'Traditional Indian attire' },
-    { name: 'Haldi', subtitle: 'A little sunshine, a lot of love', date: '15 January 2027', time: 'From 3:00 PM', description: 'Golden hues, happy hearts, and a joyful afternoon.', icon: 'flower', dress: 'Shades of yellow & ivory' },
-    { name: 'Sangeet Sandhya', subtitle: 'An evening to remember', date: '15 January 2027', time: '7:00 PM', description: 'An evening of music, dance, and memories as our two families celebrate together.', icon: 'music', dress: 'Festive Indian wear' },
-    { name: 'The Wedding', subtitle: 'Hast Melap Mahurat', date: '16 January 2027', time: '10:00 AM', description: 'Sacred vows, seven steps, and a lifetime of togetherness. Join us for our forever.', icon: 'heart', dress: 'Traditional festive attire' },
-  ],
+  {
+    "key": "ganesh",
+    "name": "Mandap Muhurat",
+    "subtitle": "An auspicious beginning",
+    "date": "15 January 2027",
+    "day": "15",
+    "time": "9:00 AM",
+    "startISO": "2027-01-15T09:00:00+05:30",
+    "description": "An auspicious beginning",
+    "icon": "sun",
+    "dress": "traditionalDress"
+  },
+  {
+    "key": "lunch",
+    "name": "Lunch",
+    "subtitle": "Bhojan Samarambh",
+    "date": "15 January 2027",
+    "day": "15",
+    "time": "12:00 PM",
+    "startISO": "2027-01-15T12:00:00+05:30",
+    "description": "Bhojan Samarambh",
+    "icon": "sun",
+    "dress": "traditionalDress"
+  },
+  {
+    "key": "mameru",
+    "name": "Mameru",
+    "subtitle": "Blessings from the maternal family",
+    "date": "15 January 2027",
+    "day": "15",
+    "time": "3:00 PM",
+    "startISO": "2027-01-15T15:00:00+05:30",
+    "description": "Blessings from the maternal family",
+    "icon": "heart",
+    "dress": "traditionalDress"
+  },
+  {
+    "key": "haldi",
+    "name": "Haldi Ceremony",
+    "subtitle": "A little sunshine, a lot of love",
+    "date": "15 January 2027",
+    "day": "15",
+    "time": "5:00 PM",
+    "startISO": "2027-01-15T17:00:00+05:30",
+    "description": "A little sunshine, a lot of love",
+    "icon": "flower",
+    "dress": "haldiDress"
+  },
+  {
+    "key": "sangeet",
+    "name": "Sangeet Sandhya",
+    "subtitle": "An evening to remember",
+    "date": "15 January 2027",
+    "day": "15",
+    "time": "6:30 PM",
+    "startISO": "2027-01-15T18:30:00+05:30",
+    "description": "An evening to remember",
+    "icon": "music",
+    "dress": "festiveDress"
+  },
+  {
+    "key": "procession",
+    "name": "Wedding Procession",
+    "subtitle": "Jaan Prasthan",
+    "date": "16 January 2027",
+    "day": "16",
+    "time": "9:00 AM",
+    "startISO": "2027-01-16T09:00:00+05:30",
+    "description": "Jaan Prasthan",
+    "icon": "sun",
+    "dress": "weddingDress"
+  },
+  {
+    "key": "wedding",
+    "name": "The Wedding",
+    "subtitle": "Hasta Melap",
+    "date": "16 January 2027",
+    "day": "16",
+    "time": "12:15 PM",
+    "startISO": "2027-01-16T12:15:00+05:30",
+    "description": "Hasta Melap",
+    "icon": "heart",
+    "dress": "weddingDress"
+  },
+  {
+    "key": "buffet",
+    "name": "Lunch",
+    "subtitle": "Swaruchi Bhojan",
+    "date": "16 January 2027",
+    "day": "16",
+    "time": "12:30 PM",
+    "startISO": "2027-01-16T12:30:00+05:30",
+    "description": "Swaruchi Bhojan",
+    "icon": "sun",
+    "dress": "weddingDress"
+  }
+] as const,
 };

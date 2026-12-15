@@ -134,3 +134,6 @@ input,textarea,button{scroll-margin-bottom:110px}
 .film-controls input[type=range]{width:100%;min-height:44px;height:44px;padding:0;border:0;accent-color:var(--maroon);cursor:pointer}
 .film-clock{grid-column:1/-1;font-size:calc(24px - var(--mobile-font-reduction));line-height:1.5;letter-spacing:.04em}
 .film-error{margin-top:16px;font-size:calc(28px - var(--mobile-font-reduction));color:var(--maroon)}
+
+/* Separate celebration days. */
+.event-day{max-width:1280px;margin:36px auto 0}.event-day .event-grid{margin:22px auto 0}.event-day-divider{border:0;border-top:1px solid #c4a36b99;margin:44px 0 32px}.event-day-label{margin:0}
