@@ -145,3 +145,12 @@ input,textarea,button{scroll-margin-bottom:110px}
 .invitation .invitation-prose{max-width:900px;margin:24px auto;line-height:1.7}
 .invitation .invitation-lineage{max-width:850px;color:var(--maroon)}
 .invitation .invitation-bridge{margin:14px auto;font-style:italic;color:var(--gold)}
+
+/* A keyboard-accessible remembrance dropdown at the end of the invitation. */
+.heaven-blessings{max-width:900px;margin:36px auto 24px;border:1px solid var(--gold);border-radius:4px;color:var(--maroon)}
+.heaven-blessings summary{padding:18px 24px;cursor:pointer;font-family:'Cormorant Garamond',serif;font-size:clamp(26px,3vw,36px);line-height:1.4;list-style-position:inside}
+.heaven-blessings summary:focus-visible{outline:3px solid var(--maroon);outline-offset:4px}
+.heaven-blessings[open] summary{border-bottom:1px solid #b5965a40}
+.heaven-blessings ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 24px;list-style:none;padding:24px;margin:0;font-size:clamp(18px,2vw,24px);line-height:1.6}
+.heaven-blessings li:last-child{grid-column:1/-1}
+@media(max-width:600px){.heaven-blessings ul{grid-template-columns:1fr;padding:20px 16px}.heaven-blessings summary{padding:16px}}

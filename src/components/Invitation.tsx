@@ -15,6 +15,18 @@ export default function Invitation() {
       <p className="invitation-copy invitation-prose invitation-lineage">{t('brideLineage')}</p>
       <p className="invitation-copy invitation-prose">{t('ceremonyInvitation')}</p>
       <p className="invitation-copy invitation-prose">{t('invitationClosing')}</p>
+      <details className="heaven-blessings">
+        <summary>{t('heavenBlessings')}</summary>
+        <ul lang="en">
+          <li>Late Kashiben Dayashankar Dave</li>
+          <li>Late Dayashankar Nagjibhai Dave</li>
+          <li>Late Chandrikaben Gunvantrai Dave</li>
+          <li>Late Gunvantrai Dayashankar Dave</li>
+          <li>Late Hiralaxmi Dineshbhai Dave</li>
+          <li>Late Dineshbhai Dayashankar Dave</li>
+          <li>Late Alkaben Mukundray Dave</li>
+        </ul>
+      </details>
       <Ornament/>
     </Reveal>
   </section>;

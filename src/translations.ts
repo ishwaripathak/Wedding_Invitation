@@ -1,5 +1,6 @@
 // English, Gujarati, Hindi. All visible invitation copy lives here.
 export const messages = {
+  heavenBlessings: ['Blessings from Heaven', 'સ્વર્ગસ્થ વડીલોના આશીર્વાદ', 'स्वर्गीय बड़ों के आशीर्वाद'],
   language: ['Invitation language', 'આમંત્રણની ભાષા', 'निमंत्रण की भाषा'],
   skip: ['Skip to invitation', 'આમંત્રણ પર જાઓ', 'निमंत्रण पर जाएँ'],
   navigation: ['Main navigation', 'મુખ્ય નેવિગેશન', 'मुख्य नेविगेशन'],
