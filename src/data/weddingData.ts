@@ -8,8 +8,8 @@ export const weddingData = {
   dateParts: { day: '16', month: 'January', year: '2027', weekday: 'Saturday', time: '12:15 PM', timezone: 'IST' },
   calendar: { start: '20270116T064500Z', uid: 'sagar-ishwari-20270116@wedding' },
   engagementNote: 'The celebrations begin with Mandap Muhurat on Friday, 15 January at 9:00 AM IST.',
-  invitation: 'With the blessings of Lord Ganesha and the love of our families, we joyfully invite you to celebrate our wedding.',
-  families: { groom: 'The Dave family', bride: 'The Pathak family' },
+  invitation: "With the blessings of Lord Ganesha, we joyfully invite you and your family to the wedding of our beloved son and daughter. Please join us in blessing Sagar and Ishwari as they begin their life together.",
+  families: {"groom": "Parents of Sagar Dave", "bride": "Parents of Ishwari Pathak"},
   venue: {
     name: 'Agrasen Foundation',
     nameGujarati: 'અગ્રસેન ફાઉન્ડેશન',
@@ -25,7 +25,7 @@ export const weddingData = {
     { src: familyCelebrationOne, alt: 'Sagar and Ishwari seated with family in front of pink drapes', caption: 'Two hearts, surrounded by love.' },
     { src: familyCelebrationTwo, alt: 'Sagar and Ishwari celebrating with family in green, maroon and gold outfits', caption: 'Two families. One beautiful beginning.' },
   ],
-  story: 'Some journeys lead you somewhere. Ours led us to each other. With full hearts and our favourite people by our side, we’re beginning the most beautiful chapter yet.',
+  story: "As parents, our hearts are filled with joy as Sagar and Ishwari begin a new chapter together. With the blessings of our elders and the love of family and friends, we look forward to celebrating their union with you.",
   events: [
   {
     "key": "ganesh",
