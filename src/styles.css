@@ -154,3 +154,13 @@ input,textarea,button{scroll-margin-bottom:110px}
 .heaven-blessings ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 24px;list-style:none;padding:24px;margin:0;font-size:clamp(18px,2vw,24px);line-height:1.6}
 .heaven-blessings li:last-child{grid-column:1/-1}
 @media(max-width:600px){.heaven-blessings ul{grid-template-columns:1fr;padding:20px 16px}.heaven-blessings summary{padding:16px}}
+
+/* Keep both family dropdowns beside each other, opening independently. */
+.family-dropdowns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:20px;max-width:1280px;margin:36px auto 24px}
+.family-dropdowns .heaven-blessings{min-width:0;width:100%;margin:0;overflow-wrap:break-word}
+.family-dropdowns .heaven-blessings summary{font-size:clamp(20px,2.5vw,32px)}
+.family-dropdowns .heaven-blessings ul{font-size:clamp(16px,1.6vw,21px);gap:14px 18px;padding:22px 18px}
+.affectionate-family .family-elder{grid-column:1/-1}
+.family-greeting{font-size:clamp(16px,1.6vw,21px);line-height:1.6;margin:0;padding:0 18px 24px}
+@media(max-width:900px){.family-dropdowns .heaven-blessings ul{grid-template-columns:1fr}}
+@media(max-width:600px){.family-dropdowns{gap:10px}.family-dropdowns .heaven-blessings summary{padding:14px 8px;font-size:20px}.family-dropdowns .heaven-blessings ul{padding:18px 10px}.family-greeting{padding:0 10px 18px}}
