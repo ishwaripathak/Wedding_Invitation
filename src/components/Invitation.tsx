@@ -42,9 +42,9 @@ export default function Invitation() {
           <li>Dhairya Girishbhai Dave</li>
           <li>Hardh Rupeshbhai Dave</li>
         </ul>
-        <p className="family-greeting" lang="en">and the entire Dave family offer their Jai Shri Krishna...</p>
       </details>
       </div>
+      <p className="family-greeting" lang="en">and the entire Dave family offer their Jai Shri Krishna...</p>
       <Ornament/>
     </Reveal>
   </section>;
