@@ -17,7 +17,7 @@ export const messages = {
   groomFamily: ["Parents of Sagar Dave", "સાગર દવેનાં માતા-પિતા", "सागर दवे के माता-पिता"],
   brideFamily: ["Parents of Ishwari Pathak", "ઈશ્વરી પાઠકનાં માતા-પિતા", "ईश्वरी पाठक के माता-पिता"],
   together: ["With love, from", "સ્નેહભર્યું આમંત્રણ", "स्नेह सहित"],
-  invitation: ["With the blessings of Lord Ganesha, we joyfully invite you and your family to the wedding of our beloved son", "શ્રી ગણેશના આશીર્વાદ સાથે, અમારા પ્રિય પુત્રના શુભ લગ્ન પ્રસંગે આપને સહપરિવાર હાર્દિક આમંત્રણ આપીએ છીએ", "श्री गणेश के आशीर्वाद से, हम अपने प्रिय पुत्र के शुभ विवाह में आपको सपरिवार सादर आमंत्रित करते हैं"],
+  invitation: ["With great joy, by the boundless grace of our merciful family deity Shri Randal Ma and the blessings of our elders, beneath auspicious green festoons, our hearts overflow with joy as we celebrate this beautiful occasion in our home.", "અમારાં દયાળુ કુળદેવી શ્રી રાંદલ માની અસીમ કૃપા અને વડીલોના આશીર્વાદથી, શુભ લીલાં તોરણો હેઠળ, અમારા આંગણે આ સુંદર પ્રસંગની ઉજવણી કરતાં અમારાં હૃદય આનંદથી છલકાય છે.", "हमारी दयालु कुलदेवी श्री रांदल माँ की असीम कृपा और बड़ों के आशीर्वाद से, शुभ हरे तोरणों तले, हमारे घर में इस सुंदर अवसर का उत्सव मनाते हुए हमारे हृदय आनंद से भर उठे हैं।"],
   invite: ["Celebrating our children", "અમારાં સંતાનોનો શુભ લગ્નોત્સવ", "हमारे बच्चों का शुभ विवाह"],
   lifetime: ["Your presence and blessings will make their new beginning even more special.", "આપની ઉપસ્થિતિ અને આશીર્વાદ તેમની નવી શરૂઆતને વધુ મંગલમય બનાવશે.", "आपकी उपस्थिति और आशीर्वाद उनकी नई शुरुआत को और भी मंगलमय बनाएँगे।"],
   month: ['January', 'જાન્યુઆરી', 'जनवरी'],
@@ -172,6 +172,12 @@ export const messages = {
   hostFather: ["Ashwin Kumar Dave", "અશ્વિન કુમાર દવે", "अश्विन कुमार दवे"],
   hostMother: ["Lina Ashwin Dave", "લીના અશ્વિન દવે", "लीना अश्विन दवे"],
   brideParentLine: ["Daughter of Dhiresh Pathak & Priti Pathak", "ધીરેશ પાઠક અને પ્રીતિ પાઠકની સુપુત્રી", "धीरेश पाठक और प्रीति पाठक की सुपुत्री"],
+  invitationSalutation: ["Dear loved ones,", "પ્રિય સ્નેહીજનો,", "प्रिय स्नेहीजनों,"],
+  groomLineage: ["The beloved son of Smt. Sangita (Leena) and Shri Ashwin Gunvantrai Dave, of Navagam (Gujarat), now residing in Pune (Maharashtra)", "નવાગામ (ગુજરાત)ના, હાલ પુણે (મહારાષ્ટ્ર) નિવાસી શ્રીમતી સંગીતા (લીના) અને શ્રી અશ્વિન ગુણવંતરાય દવેના સુપુત્ર", "नवागाम (गुजरात) के, वर्तमान में पुणे (महाराष्ट्र) निवासी श्रीमती संगीता (लीना) और श्री अश्विन गुणवंतराय दवे के सुपुत्र"],
+  marriageBridge: ["is to be united in auspicious marriage with", "સાથે શુભ લગ્નથી જોડાશે", "का शुभ विवाह होगा"],
+  brideLineage: ["The beloved daughter of Smt. Pritiben and Shri Dhireshbhai Pathak, of Rajkot (Gujarat), now residing in Ahmedabad (Gujarat)", "રાજકોટ (ગુજરાત)ના, હાલ અમદાવાદ (ગુજરાત) નિવાસી શ્રીમતી પ્રીતિબેન અને શ્રી ધીરેશભાઈ પાઠકની સુપુત્રી", "राजकोट (गुजरात) के, वर्तमान में अहमदाबाद (गुजरात) निवासी श्रीमती प्रीतिबेन और श्री धीरेशभाई पाठक की सुपुत्री"],
+  ceremonyInvitation: ["On Saturday, 16.01.2027, Samvat 2083, Posh Sud 8, in the divine presence of the deities, amid sacred chants and in the company of priests, family and friends, they will embrace the honour of married life with the noble vows of the seven steps.", "શનિવાર, 16.01.2027, સંવત 2083, પોષ સુદ 8ના શુભ દિવસે, દેવતાઓની દિવ્ય સાક્ષીએ, પવિત્ર મંત્રોચ્ચાર વચ્ચે, બ્રાહ્મણો, પરિવાર અને મિત્રોની ઉપસ્થિતિમાં, સપ્તપદીનાં પવિત્ર વચનો સાથે તેઓ ગૃહસ્થાશ્રમનું ગૌરવ સ્વીકારશે.", "शनिवार, 16.01.2027, संवत 2083, पोष सुद 8 के शुभ दिन, देवताओं की दिव्य उपस्थिति में, पवित्र मंत्रोच्चार के बीच, पुरोहितों, परिवार और मित्रों के साथ, सप्तपदी के पावन वचनों के संग वे गृहस्थ जीवन का गौरव अपनाएँगे।"],
+  invitationClosing: ["We warmly invite you and your family to join us and bless the newlyweds.", "આપને સહપરિવાર પધારી નવદંપતીને આશીર્વાદ આપવા હાર્દિક આમંત્રણ છે.", "हम आपको सपरिवार पधारकर नवदंपती को आशीर्वाद देने के लिए सादर आमंत्रित करते हैं।"],
 } as const;
 export type MessageKey = keyof typeof messages;
 export type Language = 'en' | 'gu' | 'hi';

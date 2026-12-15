@@ -6,13 +6,15 @@ export default function Invitation() {
     <Lotus className="corner-lotus left"/><Lotus className="corner-lotus right"/>
     <Reveal>
       <Ganesh/><p className="sanskrit" lang="sa">॥ श्री गणेशाय नमः ॥</p>
-      <p className="eyebrow gold">{t('together')}</p>
-      <p className="family-names">{t('hostFather')} <span>&</span> {t('hostMother')}</p>
-      <p className="invitation-copy">{d.invitation}</p>
+      <p className="family-names">{t('invitationSalutation')}</p>
+      <p className="invitation-copy invitation-prose">{d.invitation}</p>
+      <p className="invitation-copy invitation-prose invitation-lineage">{t('groomLineage')}</p>
       <h2 className="couple-names invitation-person">{d.groom}</h2>
-      <p className="script-word invitation-weds">{t('weds')}</p>
-      <p className="family-names bride-parent-line">{t('brideParentLine')}</p>
+      <p className="invitation-copy invitation-prose invitation-bridge">{t('marriageBridge')}</p>
       <h2 className="couple-names invitation-person">{d.bride}</h2>
+      <p className="invitation-copy invitation-prose invitation-lineage">{t('brideLineage')}</p>
+      <p className="invitation-copy invitation-prose">{t('ceremonyInvitation')}</p>
+      <p className="invitation-copy invitation-prose">{t('invitationClosing')}</p>
       <Ornament/>
     </Reveal>
   </section>;

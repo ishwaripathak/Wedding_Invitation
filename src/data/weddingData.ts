@@ -8,7 +8,7 @@ export const weddingData = {
   dateParts: { day: '16', month: 'January', year: '2027', weekday: 'Saturday', time: '12:15 PM', timezone: 'IST' },
   calendar: { start: '20270116T064500Z', uid: 'sagar-ishwari-20270116@wedding' },
   engagementNote: 'The celebrations begin with Mandap Muhurat on Friday, 15 January at 9:00 AM IST.',
-  invitation: "With the blessings of Lord Ganesha, we joyfully invite you and your family to the wedding of our beloved son",
+  invitation: "With great joy, by the boundless grace of our merciful family deity Shri Randal Ma and the blessings of our elders, beneath auspicious green festoons, our hearts overflow with joy as we celebrate this beautiful occasion in our home.",
   families: {"groom": "Parents of Sagar Dave", "bride": "Parents of Ishwari Pathak"},
   venue: {
     name: 'Agrasen Foundation',

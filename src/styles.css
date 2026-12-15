@@ -140,3 +140,8 @@ input,textarea,button{scroll-margin-bottom:110px}
 
 /* Keep the hosts, groom and bride lineage on distinct lines. */
 .invitation-person{display:block;margin:18px auto}.invitation-weds{margin:22px auto}.bride-parent-line{max-width:900px;line-height:1.5;margin:16px auto 20px}
+
+/* Give the full family invitation comfortable reading width and spacing. */
+.invitation .invitation-prose{max-width:900px;margin:24px auto;line-height:1.7}
+.invitation .invitation-lineage{max-width:850px;color:var(--maroon)}
+.invitation .invitation-bridge{margin:14px auto;font-style:italic;color:var(--gold)}
