@@ -1,5 +1,6 @@
 // English, Gujarati, Hindi. All visible invitation copy lives here.
 export const messages = {
+  familyGreeting: ['and the entire Dave family offer their Jai Shri Krishna...', 'તથા સમસ્ત દવે પરિવારના જય શ્રી કૃષ્ણ...', 'तथा समस्त दवे परिवार की ओर से जय श्री कृष्ण...'],
   yoursAffectionately: ['Yours affectionately', 'લિ. સ્નેહાધીન', 'स्नेह सहित'],
   heavenBlessings: ['Blessings from Heaven', 'સ્વર્ગસ્થ વડીલોના આશીર્વાદ', 'स्वर्गीय बड़ों के आशीर्वाद'],
   language: ['Invitation language', 'આમંત્રણની ભાષા', 'निमंत्रण की भाषा'],

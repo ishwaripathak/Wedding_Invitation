@@ -44,7 +44,7 @@ export default function Invitation() {
         </ul>
       </details>
       </div>
-      <p className="family-greeting" lang="en">and the entire Dave family offer their Jai Shri Krishna...</p>
+      <p className="family-greeting">{t('familyGreeting')}</p>
       <Ornament/>
     </Reveal>
   </section>;
