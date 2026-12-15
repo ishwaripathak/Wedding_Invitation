@@ -16,8 +16,8 @@ export const messages = {
   brideFull: ['Ishwari Pathak', 'ઈશ્વરી પાઠક', 'ईश्वरी पाठक'],
   groomFamily: ["Parents of Sagar Dave", "સાગર દવેનાં માતા-પિતા", "सागर दवे के माता-पिता"],
   brideFamily: ["Parents of Ishwari Pathak", "ઈશ્વરી પાઠકનાં માતા-પિતા", "ईश्वरी पाठक के माता-पिता"],
-  together: ["With love, from their parents", "માતા-પિતા તરફથી સ્નેહભર્યું આમંત્રણ", "माता-पिता की ओर से स्नेहभरा निमंत्रण"],
-  invitation: ["With the blessings of Lord Ganesha, we joyfully invite you and your family to the wedding of our beloved son and daughter. Please join us in blessing Sagar and Ishwari as they begin their life together.", "શ્રી ગણેશના આશીર્વાદ સાથે, અમારા પ્રિય પુત્ર અને પુત્રીના શુભ લગ્ન પ્રસંગે આપને સહપરિવાર હાર્દિક આમંત્રણ આપીએ છીએ. સાગર અને ઈશ્વરીના સહજીવનની મંગલ શરૂઆતમાં પધારીને નવદંપતીને આશીર્વાદ આપશો.", "श्री गणेश के आशीर्वाद से, हम अपने प्रिय पुत्र और पुत्री के शुभ विवाह में आपको सपरिवार सादर आमंत्रित करते हैं। सागर और ईश्वरी के नए जीवन की मंगल शुरुआत में पधारकर नवदंपती को अपना आशीर्वाद दें।"],
+  together: ["With love, from", "સ્નેહભર્યું આમંત્રણ", "स्नेह सहित"],
+  invitation: ["With the blessings of Lord Ganesha, we joyfully invite you and your family to the wedding of our beloved son", "શ્રી ગણેશના આશીર્વાદ સાથે, અમારા પ્રિય પુત્રના શુભ લગ્ન પ્રસંગે આપને સહપરિવાર હાર્દિક આમંત્રણ આપીએ છીએ", "श्री गणेश के आशीर्वाद से, हम अपने प्रिय पुत्र के शुभ विवाह में आपको सपरिवार सादर आमंत्रित करते हैं"],
   invite: ["Celebrating our children", "અમારાં સંતાનોનો શુભ લગ્નોત્સવ", "हमारे बच्चों का शुभ विवाह"],
   lifetime: ["Your presence and blessings will make their new beginning even more special.", "આપની ઉપસ્થિતિ અને આશીર્વાદ તેમની નવી શરૂઆતને વધુ મંગલમય બનાવશે.", "आपकी उपस्थिति और आशीर्वाद उनकी नई शुरुआत को और भी मंगलमय बनाएँगे।"],
   month: ['January', 'જાન્યુઆરી', 'जनवरी'],
@@ -169,6 +169,9 @@ export const messages = {
   buffetSubtitle: ["Swaruchi Bhojan", "લગ્નોત્સવનું ભોજન", "विवाह उत्सव का भोजन"],
   buffetDescription: ["Join our families for a celebratory meal on their wedding day.", "તેમના લગ્નના દિવસે અમારા પરિવારો સાથે ભોજનનો આનંદ માણો.", "उनके विवाह के दिन हमारे परिवारों के साथ भोजन का आनंद लें।"],
   buffetTime: ["12:30 PM", "બપોરે 12:30", "दोपहर 12:30"],
+  hostFather: ["Ashwin Kumar Dave", "અશ્વિન કુમાર દવે", "अश्विन कुमार दवे"],
+  hostMother: ["Lina Ashwin Dave", "લીના અશ્વિન દવે", "लीना अश्विन दवे"],
+  brideParentLine: ["Daughter of Dhiresh Pathak & Priti Pathak", "ધીરેશ પાઠક અને પ્રીતિ પાઠકની સુપુત્રી", "धीरेश पाठक और प्रीति पाठक की सुपुत्री"],
 } as const;
 export type MessageKey = keyof typeof messages;
 export type Language = 'en' | 'gu' | 'hi';
