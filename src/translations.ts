@@ -1,5 +1,10 @@
 // English, Gujarati, Hindi. All visible invitation copy lives here.
 export const messages = {
+  lunchFamilyPandya: ['Jigneshbhai Mukeshkumar Pandya', 'જિગ્નેશભાઈ મુકેશકુમાર પંડ્યા', 'जिग्नेशभाई मुकेशकुमार पंड्या'],
+  lunchFamilyJoshi: ['Jalpaben Chiragkumar Joshi', 'જલ્પાબેન ચિરાગકુમાર જોષી', 'जल्पाबेन चिरागकुमार जोशी'],
+  lunchFamilyHeading: ['Looking forward to welcoming you', 'લી. દર્શનાભિલાષી', 'दर्शनाभिलाषी'],
+  lunchFamilyAunt: ['Paternal aunt: Smt. Lataben Mukeshkumar Pandya', 'ફઈબા : શ્રીમતી લતાબેન મુકેશકુમાર પંડ્યા', 'बुआ : श्रीमती लताबेन मुकेशकुमार पंड्या'],
+  lunchFamilyUncle: ['Paternal uncle: Shri Mukeshkumar Fulshankar Pandya', 'ફુવા : શ્રી મુકેશકુમાર ફૂલશંકર પંડ્યા', 'फूफा : श्री मुकेशकुमार फूलशंकर पंड्या'],
   mameruFamilyHeading: ['Honouring the Mameru', 'મામેરું શોભાવશે', 'मामेरा शोभायमान करेंगे'],
   mameruGrandfather: ['Maternal grandfather: Late Hasmukhray Kalyanray Pandya', 'નાનાશ્રી : સ્વ. હસમુખરાય કલ્યાણરાય પંડ્યા', 'नानाजी : स्व. हसमुखराय कल्याणराय पंड्या'],
   mameruGrandmother: ['Maternal grandmother: Smt. Varshaben Hasmukhray Pandya', 'નાનીમા : ગં.સ્વ. વર્ષાબેન હસમુખરાય પંડ્યા', 'नानीजी : श्रीमती वर्षाबेन हसमुखराय पंड्या'],

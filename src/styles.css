@@ -156,9 +156,9 @@ input,textarea,button{scroll-margin-bottom:110px}
 .family-deities figcaption{font-size:clamp(16px,2vw,24px);line-height:1.5;color:var(--maroon)}
 .deity-photo{object-fit:contain}
 .invocation-verses{display:grid;grid-template-columns:minmax(0,1fr) minmax(90px,220px) minmax(0,1fr);align-items:center;gap:24px;max-width:1100px;margin:0 auto 40px;color:var(--maroon)}
-.invocation-verses>p{margin:0;white-space:pre-line;font-size:clamp(18px,2.3vw,26px);line-height:1.8}
+.invocation-verses>p{margin:0;white-space:pre-line;font-size:clamp(13px,calc(2.3vw - 5px),21px);font-style:italic;line-height:1.8}
 .invocation-ganesh{min-width:0}.invocation-ganesh .sanskrit{margin:0;font-size:clamp(16px,2vw,24px);line-height:1.6}
-@media(max-width:600px){.invocation-verses{grid-template-columns:minmax(0,1fr) 80px minmax(0,1fr);gap:10px}.invocation-verses>p{font-size:14px;line-height:1.65}.invocation-ganesh .ganesh{width:48px;height:55px}.invocation-ganesh .sanskrit{font-size:14px}}
+@media(max-width:600px){.invocation-verses{grid-template-columns:minmax(0,1fr) 80px minmax(0,1fr);gap:10px}.invocation-verses>p{font-size:9px;line-height:1.65}.invocation-ganesh .ganesh{width:48px;height:55px}.invocation-ganesh .sanskrit{font-size:14px}}
 @media(max-width:600px){.family-deities{gap:12px}.deity-picture{height:85px;width:100%;margin-bottom:10px}.family-deities figcaption{font-size:16px}}
 
 /* A keyboard-accessible remembrance dropdown at the end of the invitation. */

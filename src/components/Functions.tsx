@@ -27,6 +27,15 @@ export default function Functions() {
           </ul>
           <p>{t('mameruEntireFamily')}</p>
         </details>}
+        {event.key === 'buffet' && <details className="mameru-family lunch-family">
+          <summary>{t('lunchFamilyHeading')}</summary>
+          <ul>
+            <li>{t('lunchFamilyAunt')}</li>
+            <li>{t('lunchFamilyUncle')}</li>
+            <li>{t('lunchFamilyPandya')}</li>
+            <li>{t('lunchFamilyJoshi')}</li>
+          </ul>
+        </details>}
       </Reveal>)}
     </div>
     </div>)}
