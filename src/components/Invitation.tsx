@@ -18,29 +18,29 @@ export default function Invitation() {
       <div className="family-dropdowns">
       <details className="heaven-blessings">
         <summary>{t('heavenBlessings')}</summary>
-        <ul lang="en">
-          <li>Late Kashiben Dayashankar Dave</li>
-          <li>Late Dayashankar Nagjibhai Dave</li>
-          <li>Late Chandrikaben Gunvantrai Dave</li>
-          <li>Late Gunvantrai Dayashankar Dave</li>
-          <li>Late Hiralaxmi Dineshbhai Dave</li>
-          <li>Late Dineshbhai Dayashankar Dave</li>
-          <li>Late Alkaben Mukundray Dave</li>
+        <ul>
+          <li>{t('familyMember1')}</li>
+          <li>{t('familyMember2')}</li>
+          <li>{t('familyMember3')}</li>
+          <li>{t('familyMember4')}</li>
+          <li>{t('familyMember5')}</li>
+          <li>{t('familyMember6')}</li>
+          <li>{t('familyMember7')}</li>
         </ul>
       </details>
       <details className="heaven-blessings affectionate-family">
         <summary>{t('yoursAffectionately')}</summary>
-        <ul lang="en">
-          <li className="family-elder">Shri Mukundray Dayashankar Dave</li>
-          <li>Smt. Smitaben Kapilbhai Dave</li>
-          <li>Shri Kapilbhai Gunvantrai Dave</li>
-          <li>Smt. Chandniben Girishbhai Dave</li>
-          <li>Shri Girishbhai Mukundray Dave</li>
-          <li>Smt. Aartiben Rupeshbhai Dave</li>
-          <li>Shri Rupeshbhai Mukundray Dave</li>
-          <li>Vivek Ashwin Kumar Dave</li>
-          <li>Dhairya Girishbhai Dave</li>
-          <li>Hardh Rupeshbhai Dave</li>
+        <ul>
+          <li className="family-elder">{t('familyMember8')}</li>
+          <li>{t('familyMember9')}</li>
+          <li>{t('familyMember10')}</li>
+          <li>{t('familyMember11')}</li>
+          <li>{t('familyMember12')}</li>
+          <li>{t('familyMember13')}</li>
+          <li>{t('familyMember14')}</li>
+          <li>{t('familyMember15')}</li>
+          <li>{t('familyMember16')}</li>
+          <li>{t('familyMember17')}</li>
         </ul>
       </details>
       </div>
