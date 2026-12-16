@@ -19,7 +19,7 @@ export const messages = {
   familyMember17: ["Hardh Rupeshbhai Dave", "હાર્દ રૂપેશભાઈ દવે", "हार्द रूपेशभाई दवे"],
   familyGreeting: ['and the entire Dave family offer their Jai Shri Krishna...', 'તથા સમસ્ત દવે પરિવારના જય શ્રી કૃષ્ણ...', 'तथा समस्त दवे परिवार की ओर से जय श्री कृष्ण...'],
   yoursAffectionately: ['Yours affectionately', 'લિ. સ્નેહાધીન', 'स्नेह सहित'],
-  heavenBlessings: ['Blessings from Heaven', 'સ્વર્ગસ્થ વડીલોના આશીર્વાદ', 'स्वर्गीय बड़ों के आशीर्वाद'],
+  heavenBlessings: ['Blessings from Heaven', 'અંતરીક્ષના આશીષ', 'स्वर्गीय बड़ों के आशीर्वाद'],
   language: ['Invitation language', 'આમંત્રણની ભાષા', 'निमंत्रण की भाषा'],
   skip: ['Skip to invitation', 'આમંત્રણ પર જાઓ', 'निमंत्रण पर जाएँ'],
   navigation: ['Main navigation', 'મુખ્ય નેવિગેશન', 'मुख्य नेविगेशन'],
