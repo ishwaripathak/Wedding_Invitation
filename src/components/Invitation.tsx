@@ -1,11 +1,25 @@
 import {useLanguage,useWeddingData} from '../i18n';
 import { Ganesh, Ornament, Reveal, Lotus } from './Shared';
+import deities from '../assets/deities.png';
 export default function Invitation() {
   const d=useWeddingData();const {t}=useLanguage();
   return <section id="invitation" className="invitation section-pad">
     <Lotus className="corner-lotus left"/><Lotus className="corner-lotus right"/>
     <Reveal>
       <Ganesh/><p className="sanskrit" lang="sa">॥ श्री गणेशाय नमः ॥</p>
+      <div className="family-deities">
+        {([
+          ['modheshwari', '80 24 72 85'],
+          ['randalMaa', '312 24 169 85'],
+          ['bhuriyaDada', '629 24 68 85'],
+        ] as const).map(([name, crop]) => <figure key={name}>
+          <svg viewBox={crop} role="img" aria-label={t(name)} className="deity-picture">
+            <defs><clipPath id={`deity-${name}`}><rect x={crop.split(' ')[0]} y={crop.split(' ')[1]} width={crop.split(' ')[2]} height={crop.split(' ')[3]}/></clipPath></defs>
+            <image href={deities} width="791" height="112" clipPath={`url(#deity-${name})`}/>
+          </svg>
+          <figcaption>{t(name)}</figcaption>
+        </figure>)}
+      </div>
       <p className="family-names">{t('invitationSalutation')}</p>
       <p className="invitation-copy invitation-prose">{d.invitation}</p>
       <p className="invitation-copy invitation-prose invitation-lineage">{t('groomLineage')}</p>

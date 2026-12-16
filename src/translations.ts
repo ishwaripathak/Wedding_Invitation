@@ -1,5 +1,8 @@
 // English, Gujarati, Hindi. All visible invitation copy lives here.
 export const messages = {
+  modheshwari: ['Jai Shri Modheshwari Mata', 'જય શ્રી મોઢેશ્વરી માતા', 'जय श्री मोढेश्वरी माता'],
+  randalMaa: ['Jai Shri Randal Maa', 'જય શ્રી રાંદલ માં', 'जय श्री रांदल माँ'],
+  bhuriyaDada: ['Jai Shri Bhurakhiya Dada', 'જય શ્રી ભૂરખિયા દાદા', 'जय श्री भूरखिया दादा'],
   familyMember1: ["Late Kashiben Dayashankar Dave", "સ્વ. કાશીબેન દયાશંકર દવે", "स्व. काशीबेन दयाशंकर दवे"],
   familyMember2: ["Late Dayashankar Nagjibhai Dave", "સ્વ. દયાશંકર નાગજીભાઈ દવે", "स्व. दयाशंकर नागजीभाई दवे"],
   familyMember3: ["Late Chandrikaben Gunvantrai Dave", "સ્વ. ચંદ્રિકાબેન ગુણવંતરાય દવે", "स्व. चंद्रिकाबेन गुणवंतराय दवे"],
@@ -70,7 +73,7 @@ export const messages = {
   haldiDress: ['Shades of yellow & ivory', 'પીળા અને હાથીદાંત જેવા સફેદ રંગના પોશાક', 'पीले और हल्के सफेद रंग के परिधान'],
   sangeetTitle: ['Sangeet Sandhya', 'સંગીત સંધ્યા', 'संगीत संध्या'],
   sangeetSubtitle: ['An evening to remember', 'યાદગાર સાંજ', 'एक यादगार शाम'],
-  sangeetTime: ["6:30 PM", "સાંજે 6:30", "शाम 6:30"],
+  sangeetTime: ["7:30 PM", "સાંજે 7:30", "शाम 7:30"],
   sangeetDescription: ['An evening of music, dance, and memories as our two families celebrate together.', 'બંને પરિવારો સાથે મળીને સંગીત, નૃત્ય અને યાદોથી ભરેલી સાંજ ઉજવીએ.', 'दोनों परिवारों के साथ संगीत, नृत्य और यादों से भरी शाम मनाएँ।'],
   festiveDress: ['Festive Indian wear', 'ઉત્સવને અનુરૂપ ભારતીય પોશાક', 'उत्सव के अनुरूप भारतीय परिधान'],
   weddingTitle: ['The Wedding', 'લગ્ન સમારોહ', 'विवाह समारोह'],

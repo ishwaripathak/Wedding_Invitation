@@ -81,8 +81,8 @@ export const weddingData = {
     "subtitle": "An evening to remember",
     "date": "15 January 2027",
     "day": "15",
-    "time": "6:30 PM",
-    "startISO": "2027-01-15T18:30:00+05:30",
+    "time": "7:30 PM",
+    "startISO": "2027-01-15T19:30:00+05:30",
     "description": "An evening to remember",
     "icon": "music",
     "dress": "festiveDress"
