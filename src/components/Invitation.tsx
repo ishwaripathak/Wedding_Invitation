@@ -7,7 +7,11 @@ export default function Invitation() {
   return <section id="invitation" className="invitation section-pad">
     <Lotus className="corner-lotus left"/><Lotus className="corner-lotus right"/>
     <Reveal>
-      <Ganesh/><p className="sanskrit" lang="sa">॥ श्री गणेशाय नमः ॥</p>
+      <div className="invocation-verses">
+        <p>{t('invocationWelcome')}</p>
+        <div className="invocation-ganesh"><Ganesh/><p className="sanskrit" lang="sa">॥ श्री गणेशाय नमः ॥</p></div>
+        <p>{t('invocationDeities')}</p>
+      </div>
       <div className="family-deities">
         {([
           ['modheshwari', '80 24 72 85'],
@@ -20,10 +24,6 @@ export default function Invitation() {
           </svg>}
           <figcaption>{t(name)}</figcaption>
         </figure>)}
-      </div>
-      <div className="invocation-verses">
-        <p>{t('invocationWelcome')}</p>
-        <p>{t('invocationDeities')}</p>
       </div>
       <p className="family-names">{t('invitationSalutation')}</p>
       <p className="invitation-copy invitation-prose">{d.invitation}</p>
