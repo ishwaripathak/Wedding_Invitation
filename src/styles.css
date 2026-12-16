@@ -149,6 +149,7 @@ input,textarea,button{scroll-margin-bottom:110px}
 .family-deities figure{margin:0;min-width:0}
 .deity-picture{display:block;height:120px;max-width:100%;width:auto;margin:0 auto 14px;overflow:hidden}
 .family-deities figcaption{font-size:clamp(16px,2vw,24px);line-height:1.5;color:var(--maroon)}
+.deity-photo{object-fit:contain}
 @media(max-width:600px){.family-deities{gap:12px}.deity-picture{height:85px;width:100%;margin-bottom:10px}.family-deities figcaption{font-size:16px}}
 
 /* A keyboard-accessible remembrance dropdown at the end of the invitation. */

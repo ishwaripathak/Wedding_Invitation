@@ -1,6 +1,7 @@
 import {useLanguage,useWeddingData} from '../i18n';
 import { Ganesh, Ornament, Reveal, Lotus } from './Shared';
 import deities from '../assets/deities.png';
+import bhurakhiyaDada from '../assets/bhurakhiya-dada.png';
 export default function Invitation() {
   const d=useWeddingData();const {t}=useLanguage();
   return <section id="invitation" className="invitation section-pad">
@@ -13,10 +14,10 @@ export default function Invitation() {
           ['randalMaa', '312 24 169 85'],
           ['bhuriyaDada', '629 24 68 85'],
         ] as const).map(([name, crop]) => <figure key={name}>
-          <svg viewBox={crop} role="img" aria-label={t(name)} className="deity-picture">
+          {name === 'bhuriyaDada' ? <img src={bhurakhiyaDada} alt={t(name)} className="deity-picture deity-photo"/> : <svg viewBox={crop} role="img" aria-label={t(name)} className="deity-picture">
             <defs><clipPath id={`deity-${name}`}><rect x={crop.split(' ')[0]} y={crop.split(' ')[1]} width={crop.split(' ')[2]} height={crop.split(' ')[3]}/></clipPath></defs>
             <image href={deities} width="791" height="112" clipPath={`url(#deity-${name})`}/>
-          </svg>
+          </svg>}
           <figcaption>{t(name)}</figcaption>
         </figure>)}
       </div>
