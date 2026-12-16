@@ -10,8 +10,7 @@ import Instagram from './components/Instagram';
 import Video from './components/Video';
 import Countdown from './components/Countdown';
 import ThingsToKnow from './components/ThingsToKnow';
-import RSVP from './components/RSVP';
-import Wishes from './components/Wishes';
+import FamilyMessage from './components/FamilyMessage';
 import MusicPlayer from './components/MusicPlayer';
 import Footer from './components/Footer';
-export default function App(){const {t}=useLanguage();return <MotionConfig reducedMotion="user"><a className="skip-link" href="#invitation">{t('skip')}</a><main id="top"><Hero/><Invitation/><DateReveal/><Functions/><Couple/><Instagram/><Video/><Countdown/><ThingsToKnow/><RSVP/><Wishes/></main><Footer/><MusicPlayer/><LanguageSwitcher/></MotionConfig>}
+export default function App(){const {t}=useLanguage();return <MotionConfig reducedMotion="user"><a className="skip-link" href="#invitation">{t('skip')}</a><main id="top"><Hero/><Invitation/><DateReveal/><Functions/><Couple/><Instagram/><Video/><Countdown/><ThingsToKnow/><FamilyMessage/></main><Footer/><MusicPlayer/><LanguageSwitcher/></MotionConfig>}

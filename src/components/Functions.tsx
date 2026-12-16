@@ -27,7 +27,9 @@ export default function Functions() {
           </ul>
           <p>{t('mameruEntireFamily')}</p>
         </details>}
-        {event.key === 'buffet' && <details className="mameru-family lunch-family">
+      </Reveal>)}
+    </div>
+        {day === '16' && <details className="mameru-family lunch-family">
           <summary>{t('lunchFamilyHeading')}</summary>
           <ul>
             <li>{t('lunchFamilyAunt')}</li>
@@ -36,8 +38,6 @@ export default function Functions() {
             <li>{t('lunchFamilyJoshi')}</li>
           </ul>
         </details>}
-      </Reveal>)}
-    </div>
     </div>)}
   </section>;
 }

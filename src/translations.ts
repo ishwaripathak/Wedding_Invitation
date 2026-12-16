@@ -1,5 +1,11 @@
 // English, Gujarati, Hindi. All visible invitation copy lives here.
 export const messages = {
+  childrenBrotherNames: ['— Vivek, Krina Priya, Dhairya, Diya, Hardh, Hetvi', '— વિવેક, ક્રિના પ્રિયા, ધૈર્ય, દિયા, હાર્દ, હેતવી', '— विवेक, क्रिना प्रिया, धैर्य, दिया, हार्द, हेतवी'],
+  childrenUncleNames: ['— Prisha, Pahel, Havi', '— પ્રિશા, પહેલ, હવિ', '— प्रिशा, पहल, हवि'],
+  messageNav: ['A little message', 'મીઠો ટહુકો', 'एक प्यारा संदेश'],
+  childrenMessageTitle: ['A sweet little invitation', 'મીઠો ટહુકો', 'एक प्यारा निमंत्रण'],
+  childrenBrotherMessage: ['Please, please… do come to our brother’s wedding!', 'જો... જો... અમારા ભાઈ ના લગ્નમાં જરૂર જરૂર આવજો.', 'देखो... देखो... हमारे भाई की शादी में ज़रूर ज़रूर आना।'],
+  childrenUncleMessage: ['Please, please… do come to our mama’s wedding!', 'જો... જો... અમારા મામા ના લગ્નમાં જરૂર જરૂર આવજો.', 'देखो... देखो... हमारे मामा की शादी में ज़रूर ज़रूर आना।'],
   lunchFamilyPandya: ['Jigneshbhai Mukeshkumar Pandya', 'જિગ્નેશભાઈ મુકેશકુમાર પંડ્યા', 'जिग्नेशभाई मुकेशकुमार पंड्या'],
   lunchFamilyJoshi: ['Jalpaben Chiragkumar Joshi', 'જલ્પાબેન ચિરાગકુમાર જોષી', 'जल्पाबेन चिरागकुमार जोशी'],
   lunchFamilyHeading: ['Looking forward to welcoming you', 'લી. દર્શનાભિલાષી', 'दर्शनाभिलाषी'],

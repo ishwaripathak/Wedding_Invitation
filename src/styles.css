@@ -129,6 +129,11 @@ input,textarea,button{scroll-margin-bottom:110px}
 .mameru-family summary:focus-visible{outline:2px solid var(--ivory);outline-offset:3px}
 .mameru-family ul{list-style:none;padding:16px;margin:0;display:grid;gap:12px;font-size:clamp(18px,1.8vw,24px);line-height:1.6}
 .mameru-family>p{padding:0 16px 20px;margin:0;font-size:clamp(18px,1.8vw,24px);line-height:1.6}
+.event-day>.lunch-family{margin:24px auto 0;text-align:center}
+.family-message{text-align:center;background:var(--paper);color:var(--maroon)}
+.family-message h2{font-size:clamp(36px,5vw,60px)}
+.children-messages{max-width:1000px;margin:32px auto 0;display:grid;gap:32px;font-size:clamp(20px,2.5vw,30px);line-height:1.8}
+.children-messages p{margin:0}.children-messages .children-signature{font-size:clamp(18px,2vw,24px);color:#856736;margin-top:10px}
 
 /* Inline video controls sit below the picture rather than over it. */
 .local-film{max-width:560px;margin:0 auto}
