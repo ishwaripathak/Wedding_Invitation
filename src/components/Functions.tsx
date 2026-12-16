@@ -15,6 +15,18 @@ export default function Functions() {
         <h3>{event.name}</h3>
         <p className="eyebrow event-date">{event.date}</p>
         <p className="event-time">{event.time} <span>{d.dateParts.timezone}</span></p>
+        {event.key === 'mameru' && <details className="mameru-family">
+          <summary>{t('mameruFamilyHeading')}</summary>
+          <ul>
+            <li>{t('mameruGrandfather')}</li>
+            <li>{t('mameruGrandmother')}</li>
+            <li>{t('mameruUncle')}</li>
+            <li>{t('mameruAunt')}</li>
+            <li>{t('mameruAyushi')}</li>
+            <li>{t('mameruChirag')}</li>
+          </ul>
+          <p>{t('mameruEntireFamily')}</p>
+        </details>}
       </Reveal>)}
     </div>
     </div>)}

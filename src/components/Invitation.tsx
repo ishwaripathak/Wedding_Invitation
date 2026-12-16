@@ -21,6 +21,10 @@ export default function Invitation() {
           <figcaption>{t(name)}</figcaption>
         </figure>)}
       </div>
+      <div className="invocation-verses">
+        <p>{t('invocationWelcome')}</p>
+        <p>{t('invocationDeities')}</p>
+      </div>
       <p className="family-names">{t('invitationSalutation')}</p>
       <p className="invitation-copy invitation-prose">{d.invitation}</p>
       <p className="invitation-copy invitation-prose invitation-lineage">{t('groomLineage')}</p>
