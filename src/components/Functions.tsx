@@ -1,5 +1,5 @@
 import {useLanguage, useWeddingData} from '../i18n';
-import {Ornament, Reveal} from './Shared';
+import {Ornament, Reveal, GoldenSparkles} from './Shared';
 
 export default function Functions() {
   const d = useWeddingData();
@@ -16,7 +16,7 @@ export default function Functions() {
         <p className="eyebrow event-date">{event.date}</p>
         <p className="event-time">{event.time} <span>{d.dateParts.timezone}</span></p>
         {event.key === 'mameru' && <details className="mameru-family">
-          <summary>{t('mameruFamilyHeading')}</summary>
+          <summary>{t('mameruFamilyHeading')}<GoldenSparkles/></summary>
           <ul>
             <li>{t('mameruGrandfather')}</li>
             <li>{t('mameruGrandmother')}</li>
@@ -30,7 +30,7 @@ export default function Functions() {
       </Reveal>)}
     </div>
         {day === '16' && <details className="mameru-family lunch-family">
-          <summary>{t('lunchFamilyHeading')}</summary>
+          <summary>{t('lunchFamilyHeading')}<GoldenSparkles/></summary>
           <ul>
             <li>{t('lunchFamilyAunt')}</li>
             <li>{t('lunchFamilyUncle')}</li>

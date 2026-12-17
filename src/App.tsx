@@ -13,4 +13,5 @@ import ThingsToKnow from './components/ThingsToKnow';
 import FamilyMessage from './components/FamilyMessage';
 import MusicPlayer from './components/MusicPlayer';
 import Footer from './components/Footer';
-export default function App(){const {t}=useLanguage();return <MotionConfig reducedMotion="user"><a className="skip-link" href="#invitation">{t('skip')}</a><main id="top"><Hero/><Invitation/><DateReveal/><Functions/><Couple/><Instagram/><Video/><Countdown/><ThingsToKnow/><FamilyMessage/></main><Footer/><MusicPlayer/><LanguageSwitcher/></MotionConfig>}
+import SiteMotion from './components/SiteMotion';
+export default function App(){const {t}=useLanguage();return <MotionConfig reducedMotion="user"><a className="skip-link" href="#invitation">{t('skip')}</a><main id="top"><Hero/><Invitation/><DateReveal/><Functions/><Couple/><Instagram/><Video/><Countdown/><ThingsToKnow/><FamilyMessage/></main><Footer/><MusicPlayer/><LanguageSwitcher/><SiteMotion/></MotionConfig>}

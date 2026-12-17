@@ -1,5 +1,5 @@
 import {useLanguage,useWeddingData} from '../i18n';
-import { Ganesh, Ornament, Reveal, Lotus } from './Shared';
+import { Ganesh, Ornament, Reveal, Lotus, GoldenSparkles } from './Shared';
 import deities from '../assets/deities.png';
 import bhurakhiyaDada from '../assets/bhurakhiya-dada.png';
 export default function Invitation() {
@@ -36,7 +36,7 @@ export default function Invitation() {
       <p className="invitation-copy invitation-prose">{t('invitationClosing')}</p>
       <div className="family-dropdowns">
       <details className="heaven-blessings">
-        <summary>{t('heavenBlessings')}</summary>
+        <summary>{t('heavenBlessings')}<GoldenSparkles/></summary>
         <ul>
           <li>{t('familyMember1')}</li>
           <li>{t('familyMember2')}</li>
@@ -48,7 +48,7 @@ export default function Invitation() {
         </ul>
       </details>
       <details className="heaven-blessings affectionate-family">
-        <summary>{t('yoursAffectionately')}</summary>
+        <summary>{t('yoursAffectionately')}<GoldenSparkles/></summary>
         <ul>
           <li className="family-elder">{t('familyMember8')}</li>
           <li>{t('familyMember9')}</li>

@@ -182,5 +182,27 @@ input,textarea,button{scroll-margin-bottom:110px}
 .family-dropdowns .heaven-blessings ul{font-size:clamp(16px,1.6vw,21px);gap:14px 18px;padding:22px 18px}
 .affectionate-family .family-elder{grid-column:1/-1}
 .family-greeting{font-size:clamp(26px,calc(1.6vw + 10px),31px);line-height:1.6;margin:0;padding:0 18px 24px}
+
+/* Gentle entrances and gold accents; all content remains visible without motion. */
+@keyframes section-arrival{from{opacity:.65;translate:0 18px}to{opacity:1;translate:0 0}}
+@keyframes gold-twinkle{0%,100%{opacity:.35;transform:scale(.65) rotate(0deg)}50%{opacity:1;transform:scale(1.15) rotate(35deg)}}
+@keyframes gold-halo{0%,100%{box-shadow:0 0 0 1px #d5af5940,0 0 8px #d5af5914}50%{box-shadow:0 0 0 1px #e8c87999,0 0 20px #d5af5945}}
+@keyframes dropdown-arrival{from{opacity:.4;translate:0 -6px}to{opacity:1;translate:0 0}}
+.section-arrived{animation:section-arrival .9s ease-out both}
+.heaven-blessings,.mameru-family{border-color:#cba653;transition:border-color .3s,background-color .3s;animation:gold-halo 4.8s ease-in-out infinite paused}
+.heaven-blessings.sparkle-active,.mameru-family.sparkle-active{animation-play-state:running}
+.heaven-blessings>summary,.mameru-family>summary{position:relative;background:linear-gradient(110deg,#d5af5914,transparent 45%,#d5af5924)}
+.heaven-blessings:hover,.mameru-family:hover{border-color:#efd28a}
+.golden-sparkles{position:absolute;inset:0;pointer-events:none;overflow:visible}
+.golden-sparkles i{position:absolute;display:block;width:12px;height:12px;background:#d8ad47;clip-path:polygon(50% 0,62% 37%,100% 50%,62% 63%,50% 100%,38% 63%,0 50%,38% 37%);animation:gold-twinkle 3.8s ease-in-out infinite paused;opacity:.7}
+.golden-sparkles i:nth-child(1){left:5px;top:7px}
+.golden-sparkles i:nth-child(2){right:7px;top:10px;width:9px;height:9px;animation-delay:-1.8s}
+.golden-sparkles i:nth-child(3){left:12px;bottom:6px;width:7px;height:7px;animation-delay:-2.6s}
+.golden-sparkles i:nth-child(4){right:5px;bottom:5px;animation-delay:-.9s}
+.sparkle-active .golden-sparkles i{animation-play-state:running}
+details[open].heaven-blessings,details[open].mameru-family{animation:none;box-shadow:0 0 0 1px #d5af5966}
+details[open] .golden-sparkles i{animation:none;opacity:.6}
+details[open].heaven-blessings>ul,details[open].mameru-family>ul{animation:dropdown-arrival .4s ease-out}
+@media(prefers-reduced-motion:reduce){.section-arrived{translate:none}.golden-sparkles i{opacity:.7;transform:none}}
 @media(max-width:900px){.family-dropdowns .heaven-blessings ul{grid-template-columns:1fr}}
 @media(max-width:600px){.family-dropdowns{gap:10px}.family-dropdowns .heaven-blessings summary{padding:14px 8px;font-size:20px}.family-dropdowns .heaven-blessings ul{padding:18px 10px}.family-greeting{padding:0 10px 18px}}

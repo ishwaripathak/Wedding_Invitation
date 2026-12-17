@@ -1,6 +1,9 @@
 import {useLanguage} from '../i18n';
 import { motion, useReducedMotion } from 'framer-motion';
 import type { ReactNode } from 'react';
+export function GoldenSparkles() {
+  return <span className="golden-sparkles" aria-hidden="true"><i/><i/><i/><i/></span>;
+}
 export function Reveal({children, className = ''}: {children: ReactNode; className?: string}) {
   const reduced = useReducedMotion();
   return <motion.div className={className} initial={false} whileInView={reduced ? {} : {opacity: [.75, 1], y: [16, 0]}} viewport={{once: true, amount: 0.12}} transition={{duration: .75}}>{children}</motion.div>;
