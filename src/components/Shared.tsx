@@ -2,7 +2,7 @@ import {useLanguage} from '../i18n';
 import { motion, useReducedMotion } from 'framer-motion';
 import type { ReactNode } from 'react';
 export function GoldenSparkles() {
-  return <span className="golden-sparkles" aria-hidden="true"><i/><i/><i/><i/></span>;
+  return <span className="golden-sparkles" aria-hidden="true"><i/><i/><i/><i/><i/><i/><i/><i/></span>;
 }
 export function Reveal({children, className = ''}: {children: ReactNode; className?: string}) {
   const reduced = useReducedMotion();

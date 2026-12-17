@@ -1,6 +1,6 @@
 // English, Gujarati, Hindi. All visible invitation copy lives here.
 export const messages = {
-  childrenBrotherNames: ['— Vivek, Krina Priya, Dhairya, Diya, Hardh, Hetvi', '— વિવેક, ક્રિના પ્રિયા, ધૈર્ય, દિયા, હાર્દ, હેતવી', '— विवेक, क्रिना प्रिया, धैर्य, दिया, हार्द, हेतवी'],
+  childrenBrotherNames: ['— Vivek, Krishna Priya, Dhairya, Diya, Hardh, Hetvi', '— વિવેક, કૃષ્ણા પ્રિયા, ધૈર્ય, દિયા, હાર્દ, હેતવી', '— विवेक, कृष्णा प्रिया, धैर्य, दिया, हार्द, हेतवी'],
   childrenUncleNames: ['— Prisha, Pahel, Havi', '— પ્રિશા, પહેલ, હવિ', '— प्रिशा, पहल, हवि'],
   messageNav: ['A little message', 'મીઠો ટહુકો', 'एक प्यारा संदेश'],
   childrenMessageTitle: ['A sweet little invitation', 'મીઠો ટહુકો', 'एक प्यारा निमंत्रण'],
@@ -14,10 +14,10 @@ export const messages = {
   mameruFamilyHeading: ['Honouring the Mameru', 'મામેરું શોભાવશે', 'मामेरा शोभायमान करेंगे'],
   mameruGrandfather: ['Maternal grandfather: Late Hasmukhray Kalyanray Pandya', 'નાનાશ્રી : સ્વ. હસમુખરાય કલ્યાણરાય પંડ્યા', 'नानाजी : स्व. हसमुखराय कल्याणराय पंड्या'],
   mameruGrandmother: ['Maternal grandmother: Smt. Varshaben Hasmukhray Pandya', 'નાનીમા : ગં.સ્વ. વર્ષાબેન હસમુખરાય પંડ્યા', 'नानीजी : श्रीमती वर्षाबेन हसमुखराय पंड्या'],
-  mameruUncle: ['Maternal uncle: Shri Sandip Hasmukhray Pandya', 'મામા : શ્રી સંદીપ હસમુખરાય પંડ્યા', 'मामा : श्री संदीप हसमुखराय पंड्या'],
-  mameruAunt: ['Maternal aunt: Smt. Rekhaben Sandip Panday', 'મામી : શ્રીમતી રેખાબેન સંદીપ પંડ્યા', 'मामी : श्रीमती रेखाबेन संदीप पंड्या'],
-  mameruAyushi: ['Ayushi Sandip Pandya', 'આયુષી સંદીપ પંડ્યા', 'आयुषी संदीप पंड्या'],
-  mameruChirag: ['Chirag Sandip Pandya', 'ચિરાગ સંદીપ પંડ્યા', 'चिराग संदीप पंड्या'],
+  mameruUncle: ['Maternal uncle: Shri Sandeep Hasmukhray Pandya', 'મામા : શ્રી સંદીપ હસમુખરાય પંડ્યા', 'मामा : श्री संदीप हसमुखराय पंड्या'],
+  mameruAunt: ['Maternal aunt: Smt. Rekhaben Sandeep Panday', 'મામી : શ્રીમતી રેખાબેન સંદીપ પંડ્યા', 'मामी : श्रीमती रेखाबेन संदीप पंड्या'],
+  mameruAyushi: ['Ayushi Sandeep Pandya', 'આયુષી સંદીપ પંડ્યા', 'आयुषी संदीप पंड्या'],
+  mameruChirag: ['Chirag Sandeep Pandya', 'ચિરાગ સંદીપ પંડ્યા', 'चिराग संदीप पंड्या'],
   mameruEntireFamily: ['and the entire Pandya family', 'તથા સમસ્ત પંડ્યા પરિવાર', 'तथा समस्त पंड्या परिवार'],
   invocationWelcome: ['Please grace us with Riddhi and Siddhi,\nand come with your entire family.', 'રિદ્ધિ સિદ્ધિ સહિત પધારજો,\nસહકુટુંબ સાથે આવજો,', 'रिद्धि सिद्धि सहित पधारें,\nसपरिवार साथ आएँ।'],
   invocationDeities: ['Shri Gauri’s son, Ganesha.\nShri Brahma, Vishnu and Mahesh.', 'શ્રી ગૌરી પુત્ર ગણેશ ।\nશ્રી બ્રહ્મા, વિષ્ણુ, મહેશ ॥', 'श्री गौरी पुत्र गणेश ।\nश्री ब्रह्मा, विष्णु, महेश ॥'],
