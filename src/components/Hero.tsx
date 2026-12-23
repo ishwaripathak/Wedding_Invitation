@@ -18,7 +18,7 @@ export default function Hero() {const d=useWeddingData();const {t}=useLanguage()
     <nav className="hero-nav" aria-label={t('navigation')}><a href="#" className="monogram" aria-label={t('home')}>S<span>&</span>I</a><a href="#message" className="hero-rsvp">{t('messageNav')} <ArrowUpRight size={13}/></a></nav>
     <motion.div className="hero-heading" style={{opacity: reduced ? 1 : textOpacity}}>
       <p className="eyebrow">{t('celebration')}</p>
-      <h1 id="hero-title"><span>{d.groomFull}</span><em>{t('weds')}</em><span>{d.brideFull}</span></h1>
+      <h1 id="hero-title"><span>{d.groom}</span><em>{t('weds')}</em><span>{d.bride}</span></h1>
       <p className="hero-date">{d.dateParts.day} <span>{d.dateParts.month.toUpperCase()}</span> {d.dateParts.year}</p>
       <div className="hero-flourish" aria-hidden="true">✧</div>
     </motion.div>
