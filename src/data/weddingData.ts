@@ -16,7 +16,7 @@ export const weddingData = {
     address: 'Near, Club O7 Rd, Shela, Ahmedabad, Gujarat 380057',
     mapUrl: 'https://maps.app.goo.gl/Yr4jwwB1i5K1dKyf6',
   },
-  contact: { name: 'The wedding families', phone: '', email: '' },
+  contact: { name: 'The wedding families', phone: '8240418620', email: '' },
   hashtag: '#SagarWedsIshwari', instagramUrl: 'https://www.instagram.com/',
   filmUrl: './film/sagar-ishwari-wedding.mp4', filmPoster: './film/sagar-ishwari-poster.jpg',
   youtubeId: '', driveVideoId: '18rxx6v4ONfL0b_Ac_XVSo9lwvGoriH-F', templeArtwork: './temple.png', musicUrl: '',
